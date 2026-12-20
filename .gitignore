@@ -1,0 +1,10 @@
+## Output build .NET
+bin/
+obj/
+
+## Visual Studio / VS Code
+.vs/
+*.user
+
+## Berkas sementara
+*.tmp

@@ -1,0 +1,30 @@
+iJAP/  (c:\Users\GGP\Documents\APPGGP\iJAP)
+|
+|-- iJAP.vbproj              Proyek .NET 8 Windows Forms (VB.NET)
+|-- app.manifest            Manifest aplikasi (asInvoker)
+|-- .gitignore
+|-- README.md
+|
+|-- Program.vb              Titik masuk (Sub Main) + mode --shots
+|-- Enums.vb               ServerRegion, SecurityStatus, HopRole
+|-- AppSettings.vb         Pengaturan bersama (paket, timeout, satuan)
+|-- NetworkEngine.vb       Logika 3 fitur:
+|                            - BandwidthTester
+|                            - ApSecurityChecker
+|                            - NetDiagnostics (Ping/Tracert)
+|
+|-- frmMain.vb             Jendela utama: logika + event handler
+|-- frmMain.Designer.vb    Jendela utama: tata letak (menu, 3 tab, status bar)
+|-- dlgSettings.vb         Custom dialog pengaturan: logika
+|-- dlgSettings.Designer.vb  Custom dialog pengaturan: tata letak (Panel, NumericUpDown)
+|-- dlgAbout.vb            Dialog "Tentang": logika
+|-- dlgAbout.Designer.vb    Dialog "Tentang": tata letak
+|-- ScreenshotTool.vb      Pembuat gambar dokumentasi (DrawToBitmap)
+|
+|-- docs/
+|   |-- PANDUAN-SCREENSHOT.md
+|   |-- struktur-folder.txt
+|   `-- img/               (hasil gambar aplikasi)
+|
+|-- bin/   (hasil build - diabaikan git)
+`-- obj/   (berkas sementara - diabaikan git)

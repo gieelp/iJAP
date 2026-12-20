@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>iJAP</RootNamespace>
+    <AssemblyName>iJAP</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <MyType>WindowsForms</MyType>
+    <StartupObject>iJAP.Program</StartupObject>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Company>Universitas Siber Asia</Company>
+    <Product>intelligence Jaringan Aman Pintar (iJAP)</Product>
+    <Authors>Gilang Gita Purchila</Authors>
+    <Description>Aplikasi desktop untuk uji bandwidth, pemeriksaan keamanan access point, dan diagnosis Ping/Tracert.</Description>
+  </PropertyGroup>
+
+</Project>

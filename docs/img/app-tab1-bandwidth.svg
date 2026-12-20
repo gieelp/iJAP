@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0b2545" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="620" fill="#eef2f7"/>
+
+  <!-- Window -->
+  <g filter="url(#sh)">
+    <rect x="30" y="24" width="840" height="560" rx="10" fill="#ffffff" stroke="#d4dbe6"/>
+  </g>
+  <!-- Title bar -->
+  <path d="M30 34 a10 10 0 0 1 10 -10 h820 a10 10 0 0 1 10 10 v26 h-840 z" fill="#0d3b66"/>
+  <circle cx="52" cy="47" r="7" fill="#2eb6ff"/>
+  <path d="M48 47 a4 4 0 0 1 8 0" fill="none" stroke="#0d3b66" stroke-width="1.6"/>
+  <text x="70" y="52" fill="#ffffff" font-size="14" font-weight="600">iJAP — intelligence Jaringan Aman Pintar</text>
+  <g fill="#9fc2e6"><rect x="795" y="42" width="12" height="2"/><rect x="820" y="38" width="10" height="10" fill="none" stroke="#9fc2e6" stroke-width="1.6"/><path d="M846 40 l10 10 M856 40 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/></g>
+
+  <!-- Menu bar -->
+  <rect x="31" y="60" width="838" height="26" fill="#f5f7fa"/>
+  <text x="46" y="78" fill="#243b53" font-size="13">File</text>
+  <text x="86" y="78" fill="#243b53" font-size="13">Tools</text>
+  <text x="134" y="78" fill="#243b53" font-size="13">Help</text>
+
+  <!-- Tabs -->
+  <g font-size="13">
+    <rect x="40" y="94" width="150" height="30" rx="4" fill="#1565c0"/>
+    <text x="60" y="114" fill="#ffffff" font-weight="600">Uji Bandwidth</text>
+    <rect x="194" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/>
+    <text x="214" y="114" fill="#334e68">Keamanan AP</text>
+    <rect x="348" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/>
+    <text x="366" y="114" fill="#334e68">Ping / Tracert</text>
+  </g>
+  <rect x="40" y="124" width="820" height="420" fill="#ffffff" stroke="#e1e7f0"/>
+
+  <!-- GroupBox Target Server -->
+  <rect x="64" y="150" width="260" height="140" rx="4" fill="#fbfcfe" stroke="#c7d2e0"/>
+  <rect x="78" y="142" width="104" height="16" fill="#ffffff"/>
+  <text x="80" y="155" fill="#0d47a1" font-size="13" font-weight="600">Target Server</text>
+  <!-- radios -->
+  <circle cx="92" cy="186" r="7" fill="#ffffff" stroke="#1565c0" stroke-width="2"/><circle cx="92" cy="186" r="3.3" fill="#1565c0"/>
+  <text x="108" y="191" font-size="13" fill="#243b53">Dalam Negeri</text>
+  <circle cx="92" cy="218" r="7" fill="#ffffff" stroke="#9aa9bd" stroke-width="2"/>
+  <text x="108" y="223" font-size="13" fill="#243b53">Asia</text>
+  <circle cx="92" cy="250" r="7" fill="#ffffff" stroke="#9aa9bd" stroke-width="2"/>
+  <text x="108" y="255" font-size="13" fill="#243b53">Global</text>
+
+  <!-- Mulai Uji button -->
+  <rect x="348" y="164" width="150" height="40" rx="5" fill="#1565c0"/>
+  <text x="396" y="189" fill="#ffffff" font-size="14" font-weight="600">Mulai Uji</text>
+
+  <!-- ProgressBar -->
+  <rect x="348" y="230" width="480" height="24" rx="3" fill="#eef2f7" stroke="#c7d2e0"/>
+  <rect x="349" y="231" width="478" height="22" rx="3" fill="#2e9e4f"/>
+
+  <!-- Hasil group -->
+  <rect x="64" y="314" width="764" height="200" rx="4" fill="#fbfcfe" stroke="#c7d2e0"/>
+  <rect x="78" y="306" width="54" height="16" fill="#ffffff"/>
+  <text x="80" y="319" fill="#0d47a1" font-size="13" font-weight="600">Hasil</text>
+
+  <g font-size="14">
+    <text x="88" y="358" fill="#486581">Latency:</text>
+    <text x="240" y="358" fill="#102a43" font-weight="700">18 ms</text>
+    <text x="88" y="398" fill="#486581">Download:</text>
+    <text x="240" y="398" fill="#102a43" font-weight="700">72,45 Mbps</text>
+    <text x="88" y="438" fill="#486581">Upload:</text>
+    <text x="240" y="438" fill="#102a43" font-weight="700">21,30 Mbps</text>
+    <text x="88" y="482" fill="#486581">Kualitas:</text>
+  </g>
+  <text x="238" y="484" fill="#2e7d32" font-size="18" font-weight="800">Baik</text>
+
+  <!-- Status bar -->
+  <rect x="31" y="558" width="838" height="25" fill="#f0f3f8"/>
+  <text x="46" y="575" fill="#486581" font-size="12">Uji bandwidth selesai — Baik</text>
+
+  <text x="40" y="606" fill="#829ab1" font-size="12" font-style="italic">Gambar 18. Hasil uji bandwidth — Tab 1 (ilustrasi UI iJAP)</text>
+</svg>

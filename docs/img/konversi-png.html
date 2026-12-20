@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>iJAP — Konversi gambar ke PNG</title>
+<style>
+  body{font-family:Segoe UI,Arial,sans-serif;background:#eef2f7;margin:0;padding:24px;color:#243b53}
+  h1{font-size:20px;color:#0d47a1}
+  p{max-width:880px}
+  .bar{margin:16px 0}
+  button{background:#1565c0;color:#fff;border:0;border-radius:6px;padding:10px 16px;font-size:14px;cursor:pointer}
+  button.sec{background:#fff;color:#1565c0;border:1px solid #1565c0;margin-left:10px}
+  .item{background:#fff;border:1px solid #d4dbe6;border-radius:8px;padding:14px;margin:14px 0;max-width:980px}
+  .item h3{margin:0 0 10px;font-size:14px}
+  .item svg{max-width:100%;height:auto;border:1px solid #eef2f7}
+</style>
+</head>
+<body>
+<h1>Konversi ilustrasi UI iJAP ke PNG</h1>
+<p>Halaman ini berjalan sepenuhnya di browser (tanpa internet / instalasi). Klik
+<b>Unduh semua PNG</b> untuk menyimpan kelima gambar resolusi tinggi (skala 2×),
+atau unduh satu per satu. PNG dapat langsung dimasukkan ke PowerPoint / Word.</p>
+<div class="bar">
+  <button onclick="unduhSemua()">⬇ Unduh semua PNG</button>
+  <span id="info" style="margin-left:12px;color:#486581"></span>
+</div>
+<div id="wrap"></div>
+
+<!-- SVG sumber (inline, agar bekerja saat dibuka langsung/double-click) -->
+<div id="src" style="display:none">
+
+<div class="svgsrc" data-nama="app-tab1-bandwidth" data-judul="Tab 1 — Uji Bandwidth">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="Segoe UI, Arial, sans-serif"><defs><filter id="sh1" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0b2545" flood-opacity="0.18"/></filter></defs><rect width="900" height="620" fill="#eef2f7"/><g filter="url(#sh1)"><rect x="30" y="24" width="840" height="560" rx="10" fill="#ffffff" stroke="#d4dbe6"/></g><path d="M30 34 a10 10 0 0 1 10 -10 h820 a10 10 0 0 1 10 10 v26 h-840 z" fill="#0d3b66"/><circle cx="52" cy="47" r="7" fill="#2eb6ff"/><path d="M48 47 a4 4 0 0 1 8 0" fill="none" stroke="#0d3b66" stroke-width="1.6"/><text x="70" y="52" fill="#ffffff" font-size="14" font-weight="600">iJAP — intelligence Jaringan Aman Pintar</text><g fill="#9fc2e6"><rect x="795" y="42" width="12" height="2"/><rect x="820" y="38" width="10" height="10" fill="none" stroke="#9fc2e6" stroke-width="1.6"/><path d="M846 40 l10 10 M856 40 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/></g><rect x="31" y="60" width="838" height="26" fill="#f5f7fa"/><text x="46" y="78" fill="#243b53" font-size="13">File</text><text x="86" y="78" fill="#243b53" font-size="13">Tools</text><text x="134" y="78" fill="#243b53" font-size="13">Help</text><g font-size="13"><rect x="40" y="94" width="150" height="30" rx="4" fill="#1565c0"/><text x="60" y="114" fill="#ffffff" font-weight="600">Uji Bandwidth</text><rect x="194" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/><text x="214" y="114" fill="#334e68">Keamanan AP</text><rect x="348" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/><text x="366" y="114" fill="#334e68">Ping / Tracert</text></g><rect x="40" y="124" width="820" height="420" fill="#ffffff" stroke="#e1e7f0"/><rect x="64" y="150" width="260" height="140" rx="4" fill="#fbfcfe" stroke="#c7d2e0"/><rect x="78" y="142" width="104" height="16" fill="#ffffff"/><text x="80" y="155" fill="#0d47a1" font-size="13" font-weight="600">Target Server</text><circle cx="92" cy="186" r="7" fill="#ffffff" stroke="#1565c0" stroke-width="2"/><circle cx="92" cy="186" r="3.3" fill="#1565c0"/><text x="108" y="191" font-size="13" fill="#243b53">Dalam Negeri</text><circle cx="92" cy="218" r="7" fill="#ffffff" stroke="#9aa9bd" stroke-width="2"/><text x="108" y="223" font-size="13" fill="#243b53">Asia</text><circle cx="92" cy="250" r="7" fill="#ffffff" stroke="#9aa9bd" stroke-width="2"/><text x="108" y="255" font-size="13" fill="#243b53">Global</text><rect x="348" y="164" width="150" height="40" rx="5" fill="#1565c0"/><text x="396" y="189" fill="#ffffff" font-size="14" font-weight="600">Mulai Uji</text><rect x="348" y="230" width="480" height="24" rx="3" fill="#eef2f7" stroke="#c7d2e0"/><rect x="349" y="231" width="478" height="22" rx="3" fill="#2e9e4f"/><rect x="64" y="314" width="764" height="200" rx="4" fill="#fbfcfe" stroke="#c7d2e0"/><rect x="78" y="306" width="54" height="16" fill="#ffffff"/><text x="80" y="319" fill="#0d47a1" font-size="13" font-weight="600">Hasil</text><g font-size="14"><text x="88" y="358" fill="#486581">Latency:</text><text x="240" y="358" fill="#102a43" font-weight="700">18 ms</text><text x="88" y="398" fill="#486581">Download:</text><text x="240" y="398" fill="#102a43" font-weight="700">72,45 Mbps</text><text x="88" y="438" fill="#486581">Upload:</text><text x="240" y="438" fill="#102a43" font-weight="700">21,30 Mbps</text><text x="88" y="482" fill="#486581">Kualitas:</text></g><text x="238" y="484" fill="#2e7d32" font-size="18" font-weight="800">Baik</text><rect x="31" y="558" width="838" height="25" fill="#f0f3f8"/><text x="46" y="575" fill="#486581" font-size="12">Uji bandwidth selesai — Baik</text></svg>
+</div>
+
+<div class="svgsrc" data-nama="app-tab2-keamanan" data-judul="Tab 2 — Keamanan AP">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="Segoe UI, Arial, sans-serif"><defs><filter id="sh2" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0b2545" flood-opacity="0.18"/></filter></defs><rect width="900" height="620" fill="#eef2f7"/><g filter="url(#sh2)"><rect x="30" y="24" width="840" height="560" rx="10" fill="#ffffff" stroke="#d4dbe6"/></g><path d="M30 34 a10 10 0 0 1 10 -10 h820 a10 10 0 0 1 10 10 v26 h-840 z" fill="#0d3b66"/><circle cx="52" cy="47" r="7" fill="#2eb6ff"/><path d="M48 47 a4 4 0 0 1 8 0" fill="none" stroke="#0d3b66" stroke-width="1.6"/><text x="70" y="52" fill="#ffffff" font-size="14" font-weight="600">iJAP — intelligence Jaringan Aman Pintar</text><g fill="#9fc2e6"><rect x="795" y="42" width="12" height="2"/><rect x="820" y="38" width="10" height="10" fill="none" stroke="#9fc2e6" stroke-width="1.6"/><path d="M846 40 l10 10 M856 40 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/></g><rect x="31" y="60" width="838" height="26" fill="#f5f7fa"/><text x="46" y="78" fill="#243b53" font-size="13">File</text><text x="86" y="78" fill="#243b53" font-size="13">Tools</text><text x="134" y="78" fill="#243b53" font-size="13">Help</text><g font-size="13"><rect x="40" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/><text x="60" y="114" fill="#334e68">Uji Bandwidth</text><rect x="194" y="94" width="150" height="30" rx="4" fill="#1565c0"/><text x="214" y="114" fill="#ffffff" font-weight="600">Keamanan AP</text><rect x="348" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/><text x="366" y="114" fill="#334e68">Ping / Tracert</text></g><rect x="40" y="124" width="820" height="420" fill="#ffffff" stroke="#e1e7f0"/><text x="64" y="166" font-size="13" fill="#243b53">IP Access Point:</text><rect x="176" y="150" width="220" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/><text x="186" y="167" font-size="13" fill="#102a43">192.168.1.1</text><rect x="416" y="148" width="150" height="28" rx="5" fill="#1565c0"/><text x="446" y="167" fill="#ffffff" font-size="13" font-weight="600">Cek Keamanan</text><text x="64" y="204" font-size="15" font-weight="800" fill="#b22222">Status: RENTAN</text><rect x="64" y="222" width="764" height="240" fill="#ffffff" stroke="#c7d2e0"/><rect x="64" y="222" width="764" height="28" fill="#13335c"/><g fill="#ffffff" font-size="12" font-weight="600"><text x="78" y="241">Merek</text><text x="214" y="241">Tipe</text><text x="414" y="241">UID Teridentifikasi</text><text x="564" y="241">Password Teridentifikasi</text><text x="744" y="241">Status</text></g><g stroke="#dbe3ee"><line x1="204" y1="250" x2="204" y2="462"/><line x1="404" y1="250" x2="404" y2="462"/><line x1="554" y1="250" x2="554" y2="462"/><line x1="734" y1="250" x2="734" y2="462"/></g><rect x="64" y="250" width="764" height="30" fill="#fff7f7"/><g font-size="13" fill="#102a43"><text x="78" y="270">TP-Link</text><text x="214" y="270">TL-WR841N</text><text x="414" y="270">admin</text><text x="564" y="270">admin</text></g><text x="744" y="270" font-size="13" font-weight="700" fill="#b22222">RENTAN</text><text x="64" y="492" font-size="13" fill="#486581">Saran: Segera ganti UID dan password bawaan pabrik dengan kata sandi yang kuat.</text><rect x="31" y="558" width="838" height="25" fill="#f0f3f8"/><text x="46" y="575" fill="#486581" font-size="12">Pemeriksaan AP selesai</text></svg>
+</div>
+
+<div class="svgsrc" data-nama="app-tab3-ping" data-judul="Tab 3 — Ping / Tracert">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="Segoe UI, Arial, sans-serif"><defs><filter id="sh3" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0b2545" flood-opacity="0.18"/></filter></defs><rect width="900" height="620" fill="#eef2f7"/><g filter="url(#sh3)"><rect x="30" y="24" width="840" height="560" rx="10" fill="#ffffff" stroke="#d4dbe6"/></g><path d="M30 34 a10 10 0 0 1 10 -10 h820 a10 10 0 0 1 10 10 v26 h-840 z" fill="#0d3b66"/><circle cx="52" cy="47" r="7" fill="#2eb6ff"/><path d="M48 47 a4 4 0 0 1 8 0" fill="none" stroke="#0d3b66" stroke-width="1.6"/><text x="70" y="52" fill="#ffffff" font-size="14" font-weight="600">iJAP — intelligence Jaringan Aman Pintar</text><g fill="#9fc2e6"><rect x="795" y="42" width="12" height="2"/><rect x="820" y="38" width="10" height="10" fill="none" stroke="#9fc2e6" stroke-width="1.6"/><path d="M846 40 l10 10 M856 40 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/></g><rect x="31" y="60" width="838" height="26" fill="#f5f7fa"/><text x="46" y="78" fill="#243b53" font-size="13">File</text><text x="86" y="78" fill="#243b53" font-size="13">Tools</text><text x="134" y="78" fill="#243b53" font-size="13">Help</text><g font-size="13"><rect x="40" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/><text x="60" y="114" fill="#334e68">Uji Bandwidth</text><rect x="194" y="94" width="150" height="30" rx="4" fill="#e3e9f2"/><text x="214" y="114" fill="#334e68">Keamanan AP</text><rect x="348" y="94" width="150" height="30" rx="4" fill="#1565c0"/><text x="366" y="114" fill="#ffffff" font-weight="600">Ping / Tracert</text></g><rect x="40" y="124" width="820" height="420" fill="#ffffff" stroke="#e1e7f0"/><text x="64" y="166" font-size="13" fill="#243b53">Perintah:</text><rect x="126" y="150" width="120" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/><text x="136" y="167" font-size="13" fill="#102a43">Tracert</text><path d="M232 160 l6 6 l6 -6" fill="none" stroke="#486581" stroke-width="1.6"/><text x="266" y="166" font-size="13" fill="#243b53">Host / IP:</text><rect x="330" y="150" width="240" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/><text x="340" y="167" font-size="13" fill="#102a43">8.8.8.8</text><rect x="588" y="152" width="16" height="16" rx="3" fill="#1565c0"/><path d="M591 160 l3 3 l6 -7" fill="none" stroke="#fff" stroke-width="2"/><text x="612" y="166" font-size="12" fill="#243b53">Selesaikan nama host (DNS)</text><rect x="64" y="184" width="150" height="30" rx="5" fill="#1565c0"/><text x="108" y="204" fill="#ffffff" font-size="14" font-weight="600">Jalankan</text><rect x="64" y="226" width="390" height="300" fill="#0e1b2a" stroke="#0a1420"/><g font-family="Consolas, monospace" font-size="11.5" fill="#cfe3ff"><text x="76" y="250">Tracert ke 8.8.8.8 (maks 30 hop):</text><text x="76" y="286"> 1  192.168.1.1      1 ms    Gateway</text><text x="76" y="306"> 2  192.168.1.2      2 ms    Access Point</text><text x="76" y="326"> 3  10.20.0.1        8 ms    Jaringan lokal / router ISP</text><text x="76" y="346"> 4  114.5.12.34      12 ms   IP Publik (ISP)</text><text x="76" y="366"> 5  8.8.8.8          25 ms   Tujuan</text></g><rect x="466" y="226" width="362" height="300" fill="#ffffff" stroke="#c7d2e0"/><rect x="466" y="226" width="362" height="26" fill="#13335c"/><g fill="#ffffff" font-size="12" font-weight="600"><text x="476" y="244">Hop</text><text x="520" y="244">Alamat IP</text><text x="648" y="244">Latency</text><text x="722" y="244">Keterangan</text></g><g stroke="#dbe3ee"><line x1="512" y1="252" x2="512" y2="526"/><line x1="640" y1="252" x2="640" y2="526"/><line x1="712" y1="252" x2="712" y2="526"/></g><g font-size="12" fill="#102a43"><text x="482" y="272">1</text><text x="520" y="272">192.168.1.1</text><text x="648" y="272">1 ms</text><text x="720" y="272">Gateway</text><text x="482" y="298">2</text><text x="520" y="298">192.168.1.2</text><text x="648" y="298">2 ms</text><text x="720" y="298">Access Point</text><text x="482" y="324">3</text><text x="520" y="324">10.20.0.1</text><text x="648" y="324">8 ms</text><text x="720" y="324" font-size="11">Jaringan lokal / ISP</text><text x="482" y="350">4</text><text x="520" y="350">114.5.12.34</text><text x="648" y="350">12 ms</text><text x="720" y="350">IP Publik (ISP)</text><text x="482" y="376">5</text><text x="520" y="376">8.8.8.8</text><text x="648" y="376">25 ms</text><text x="720" y="376">Tujuan</text></g><rect x="31" y="558" width="838" height="25" fill="#f0f3f8"/><text x="46" y="575" fill="#486581" font-size="12">Tracert selesai — 5 hop</text></svg>
+</div>
+
+<div class="svgsrc" data-nama="dlg-settings" data-judul="Dialog Pengaturan">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="312" viewBox="0 0 520 312" font-family="Segoe UI, Arial, sans-serif"><defs><filter id="shs" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#0b2545" flood-opacity="0.2"/></filter></defs><rect width="520" height="312" fill="#eef2f7"/><g filter="url(#shs)"><rect x="40" y="18" width="440" height="266" rx="8" fill="#ffffff" stroke="#d4dbe6"/></g><path d="M40 26 a8 8 0 0 1 8 -8 h424 a8 8 0 0 1 8 8 v24 h-440 z" fill="#0d3b66"/><text x="56" y="43" fill="#ffffff" font-size="13" font-weight="600">Pengaturan iJAP</text><path d="M452 34 l10 10 M462 34 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/><rect x="60" y="66" width="400" height="150" rx="4" fill="#fbfcfe" stroke="#c7d2e0"/><text x="78" y="98" font-size="13" fill="#243b53">Jumlah paket ping:</text><rect x="300" y="84" width="120" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/><text x="310" y="101" font-size="13" fill="#102a43">4</text><g stroke="#9aa9bd"><rect x="404" y="84" width="16" height="12" fill="#f0f3f8"/><rect x="404" y="96" width="16" height="12" fill="#f0f3f8"/></g><path d="M408 92 l4 -4 l4 4" fill="none" stroke="#486581" stroke-width="1.4"/><path d="M408 100 l4 4 l4 -4" fill="none" stroke="#486581" stroke-width="1.4"/><text x="78" y="138" font-size="13" fill="#243b53">Timeout (ms):</text><rect x="300" y="124" width="120" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/><text x="310" y="141" font-size="13" fill="#102a43">1000</text><g stroke="#9aa9bd"><rect x="404" y="124" width="16" height="12" fill="#f0f3f8"/><rect x="404" y="136" width="16" height="12" fill="#f0f3f8"/></g><path d="M408 132 l4 -4 l4 4" fill="none" stroke="#486581" stroke-width="1.4"/><path d="M408 140 l4 4 l4 -4" fill="none" stroke="#486581" stroke-width="1.4"/><text x="78" y="184" font-size="13" fill="#243b53">Satuan hasil:</text><rect x="240" y="170" width="180" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/><text x="250" y="187" font-size="13" fill="#102a43">Mbps (bit per detik)</text><path d="M404 178 l6 6 l6 -6" fill="none" stroke="#486581" stroke-width="1.6"/><rect x="300" y="236" width="80" height="30" rx="5" fill="#1565c0"/><text x="330" y="256" fill="#ffffff" font-size="13" font-weight="600">OK</text><rect x="392" y="236" width="84" height="30" rx="5" fill="#ffffff" stroke="#9aa9bd"/><text x="422" y="256" fill="#334e68" font-size="13">Batal</text></svg>
+</div>
+
+<div class="svgsrc" data-nama="dlg-about" data-judul="Dialog Tentang">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" font-family="Segoe UI, Arial, sans-serif"><defs><filter id="sha" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#0b2545" flood-opacity="0.2"/></filter></defs><rect width="540" height="360" fill="#eef2f7"/><g filter="url(#sha)"><rect x="40" y="18" width="460" height="326" rx="8" fill="#ffffff" stroke="#d4dbe6"/></g><path d="M40 26 a8 8 0 0 1 8 -8 h444 a8 8 0 0 1 8 8 v24 h-460 z" fill="#0d3b66"/><text x="56" y="43" fill="#ffffff" font-size="13" font-weight="600">Tentang iJAP</text><path d="M472 34 l10 10 M482 34 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/><text x="64" y="96" fill="#0d47a1" font-size="34" font-weight="800">iJAP</text><text x="66" y="122" fill="#334e68" font-size="14">intelligence Jaringan Aman Pintar</text><g font-size="13" fill="#243b53"><text x="66" y="160">Versi 1.0.0</text><text x="66" y="188">Aplikasi desktop untuk uji bandwidth, pemeriksaan keamanan</text><text x="66" y="206">access point, dan diagnosis Ping/Tracert.</text><text x="66" y="242">Pengembang : Gilang Gita Purchila</text><text x="66" y="264">NIM        : 250401010558</text><text x="66" y="286">Mata Kuliah: Pemrograman Visual (IF 104)</text><text x="66" y="308">Prodi      : Informatika — Universitas Siber Asia</text></g><rect x="392" y="298" width="90" height="30" rx="5" fill="#1565c0"/><text x="424" y="318" fill="#ffffff" font-size="13" font-weight="600">Tutup</text></svg>
+</div>
+
+</div>
+
+<script>
+const SKALA = 2;
+function rasterize(svgEl, nama){
+  return new Promise((resolve,reject)=>{
+    const vb = svgEl.viewBox.baseVal;
+    const w = vb && vb.width ? vb.width : svgEl.width.baseVal.value;
+    const h = vb && vb.height ? vb.height : svgEl.height.baseVal.value;
+    const xml = new XMLSerializer().serializeToString(svgEl);
+    const blob = new Blob([xml], {type:'image/svg+xml;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = ()=>{
+      const c = document.createElement('canvas');
+      c.width = Math.round(w*SKALA); c.height = Math.round(h*SKALA);
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#ffffff'; ctx.fillRect(0,0,c.width,c.height);
+      ctx.drawImage(img,0,0,c.width,c.height);
+      URL.revokeObjectURL(url);
+      c.toBlob(b=>{
+        const a=document.createElement('a');
+        a.href=URL.createObjectURL(b); a.download=nama+'.png';
+        document.body.appendChild(a); a.click(); a.remove(); resolve();
+      },'image/png');
+    };
+    img.onerror=reject; img.src=url;
+  });
+}
+async function unduhSemua(){
+  document.getElementById('info').textContent='Memproses...';
+  for(const it of document.querySelectorAll('#wrap .item')){
+    await rasterize(it.querySelector('svg'), it.dataset.nama);
+    await new Promise(r=>setTimeout(r,350));
+  }
+  document.getElementById('info').textContent='Selesai — periksa folder Unduhan Anda.';
+}
+(function init(){
+  const wrap=document.getElementById('wrap');
+  for(const s of document.querySelectorAll('#src .svgsrc')){
+    const div=document.createElement('div'); div.className='item'; div.dataset.nama=s.dataset.nama;
+    const h=document.createElement('h3'); h.textContent=s.dataset.judul+'  ('+s.dataset.nama+'.png)';
+    const btn=document.createElement('button'); btn.className='sec'; btn.textContent='⬇ Unduh PNG';
+    btn.onclick=()=>rasterize(div.querySelector('svg'), s.dataset.nama);
+    h.appendChild(btn); div.appendChild(h);
+    div.appendChild(s.querySelector('svg').cloneNode(true));
+    wrap.appendChild(div);
+  }
+})();
+</script>
+</body>
+</html>

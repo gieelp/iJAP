@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="400" viewBox="0 0 540 400" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#0b2545" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="540" height="400" fill="#eef2f7"/>
+  <g filter="url(#sh)"><rect x="40" y="26" width="460" height="326" rx="8" fill="#ffffff" stroke="#d4dbe6"/></g>
+  <path d="M40 34 a8 8 0 0 1 8 -8 h444 a8 8 0 0 1 8 8 v24 h-460 z" fill="#0d3b66"/>
+  <text x="56" y="51" fill="#ffffff" font-size="13" font-weight="600">Tentang iJAP</text>
+  <path d="M472 42 l10 10 M482 42 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/>
+
+  <text x="64" y="104" fill="#0d47a1" font-size="34" font-weight="800">iJAP</text>
+  <text x="66" y="130" fill="#334e68" font-size="14">intelligence Jaringan Aman Pintar</text>
+
+  <g font-size="13" fill="#243b53">
+    <text x="66" y="168">Versi 1.0.0</text>
+    <text x="66" y="196">Aplikasi desktop untuk uji bandwidth, pemeriksaan keamanan</text>
+    <text x="66" y="214">access point, dan diagnosis Ping/Tracert.</text>
+    <text x="66" y="250">Pengembang : Gilang Gita Purchila</text>
+    <text x="66" y="272">NIM        : 250401010558</text>
+    <text x="66" y="294">Mata Kuliah: Pemrograman Visual (IF 104)</text>
+    <text x="66" y="316">Prodi      : Informatika — Universitas Siber Asia</text>
+  </g>
+
+  <rect x="392" y="306" width="90" height="30" rx="5" fill="#1565c0"/>
+  <text x="424" y="326" fill="#ffffff" font-size="13" font-weight="600">Tutup</text>
+
+  <text x="40" y="376" fill="#829ab1" font-size="12" font-style="italic">Gambar 2. Dialog dlgAbout dari menu Help (ilustrasi UI iJAP)</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#0b2545" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="520" height="340" fill="#eef2f7"/>
+  <g filter="url(#sh)"><rect x="40" y="30" width="440" height="266" rx="8" fill="#ffffff" stroke="#d4dbe6"/></g>
+  <path d="M40 38 a8 8 0 0 1 8 -8 h424 a8 8 0 0 1 8 8 v24 h-440 z" fill="#0d3b66"/>
+  <text x="56" y="55" fill="#ffffff" font-size="13" font-weight="600">Pengaturan iJAP</text>
+  <g fill="#9fc2e6"><path d="M452 46 l10 10 M462 46 l-10 10" stroke="#9fc2e6" stroke-width="1.6"/></g>
+
+  <!-- Panel container -->
+  <rect x="60" y="78" width="400" height="150" rx="4" fill="#fbfcfe" stroke="#c7d2e0"/>
+
+  <text x="78" y="110" font-size="13" fill="#243b53">Jumlah paket ping:</text>
+  <rect x="300" y="96" width="120" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/>
+  <text x="310" y="113" font-size="13" fill="#102a43">4</text>
+  <g stroke="#9aa9bd"><rect x="404" y="96" width="16" height="12" fill="#f0f3f8"/><rect x="404" y="108" width="16" height="12" fill="#f0f3f8"/></g>
+  <path d="M408 104 l4 -4 l4 4" fill="none" stroke="#486581" stroke-width="1.4"/><path d="M408 112 l4 4 l4 -4" fill="none" stroke="#486581" stroke-width="1.4"/>
+
+  <text x="78" y="150" font-size="13" fill="#243b53">Timeout (ms):</text>
+  <rect x="300" y="136" width="120" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/>
+  <text x="310" y="153" font-size="13" fill="#102a43">1000</text>
+  <g stroke="#9aa9bd"><rect x="404" y="136" width="16" height="12" fill="#f0f3f8"/><rect x="404" y="148" width="16" height="12" fill="#f0f3f8"/></g>
+  <path d="M408 144 l4 -4 l4 4" fill="none" stroke="#486581" stroke-width="1.4"/><path d="M408 152 l4 4 l4 -4" fill="none" stroke="#486581" stroke-width="1.4"/>
+
+  <text x="78" y="196" font-size="13" fill="#243b53">Satuan hasil:</text>
+  <rect x="240" y="182" width="180" height="24" rx="3" fill="#ffffff" stroke="#9aa9bd"/>
+  <text x="250" y="199" font-size="13" fill="#102a43">Mbps (bit per detik)</text>
+  <path d="M404 190 l6 6 l6 -6" fill="none" stroke="#486581" stroke-width="1.6"/>
+
+  <!-- Buttons -->
+  <rect x="300" y="248" width="80" height="30" rx="5" fill="#1565c0"/>
+  <text x="330" y="268" fill="#ffffff" font-size="13" font-weight="600">OK</text>
+  <rect x="392" y="248" width="84" height="30" rx="5" fill="#ffffff" stroke="#9aa9bd"/>
+  <text x="422" y="268" fill="#334e68" font-size="13">Batal</text>
+
+  <text x="40" y="320" fill="#829ab1" font-size="12" font-style="italic">Gambar 9. Custom dialog dlgSettings (ilustrasi UI iJAP)</text>
+</svg>
