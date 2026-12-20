@@ -45,6 +45,9 @@ Public Class frmMain
         cmbPerintah.Items.AddRange(New Object() {"Ping", "Tracert"})
         cmbPerintah.SelectedIndex = 0
         lblStatus.Text = "Siap"
+
+        ' Contoh perhitungan (variabel, konstanta, operator) -> tampil di Output/Debug
+        Diagnostics.Debug.WriteLine("[iJAP] Contoh perhitungan: " & ContohPerhitungan.Jalankan())
     End Sub
 
     ' =================================================================
