@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 480 264" font-family="Segoe UI, Arial, sans-serif">
+  <defs><filter id="d" x="-8%" y="-8%" width="116%" height="120%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0b2545" flood-opacity="0.22"/></filter></defs>
+  <rect width="480" height="264" fill="#eef2f7"/>
+  <g filter="url(#d)"><rect x="20" y="16" width="440" height="210" rx="8" fill="#ffffff" stroke="#d4dbe6"/></g>
+  <text x="40" y="44" font-size="13" fill="#1a1a1a" font-weight="600">Ringkasan Uji Bandwidth</text>
+  <path d="M436 32 l12 12 M448 32 l-12 12" stroke="#5a6b7b" stroke-width="1.4"/>
+  <line x1="20" y1="58" x2="460" y2="58" stroke="#eef1f5"/>
+  <!-- icon: Information (blue i) -->
+  <circle cx="58" cy="108" r="20" fill="#1565c0"/>
+  <circle cx="58" cy="98" r="2.6" fill="#ffffff"/>
+  <rect x="55.6" y="104" width="4.8" height="16" rx="2" fill="#ffffff"/>
+  <!-- text -->
+  <g font-size="13.5" fill="#1a1a1a">
+    <text x="92" y="88">Server: Server Dalam Negeri</text>
+    <text x="92" y="110">Download: 72,45 Mbps</text>
+    <text x="92" y="132">Upload: 21,30 Mbps</text>
+    <text x="92" y="152">Latency: 18 ms</text>
+    <text x="92" y="174" font-weight="600">Kualitas koneksi: Baik</text>
+  </g>
+  <!-- footer -->
+  <path d="M20 182 h440 v36 a8 8 0 0 1 -8 8 h-424 a8 8 0 0 1 -8 -8 z" fill="#f6f8fa"/>
+  <line x1="20" y1="182" x2="460" y2="182" stroke="#e7ebf0"/>
+  <rect x="358" y="190" width="88" height="30" rx="5" fill="#1565c0"/>
+  <text x="402" y="210" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="600">OK</text>
+
+  <text x="20" y="250" fill="#829ab1" font-size="12" font-style="italic">Gambar 8. Informasi hasil uji (OK · Information)</text>
+</svg>
