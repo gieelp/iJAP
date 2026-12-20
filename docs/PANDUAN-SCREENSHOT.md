@@ -26,6 +26,7 @@ bisa langsung di-*Insert* ke PowerPoint 2016+/Word):
 | `msgbox-konfirmasi.svg`  | Gambar 6 — MessageBox Konfirmasi (YesNo · Question) |
 | `msgbox-peringatan.svg`  | Gambar 7 — MessageBox Peringatan (OK · Warning) |
 | `msgbox-informasi.svg`   | Gambar 8 — MessageBox Informasi (OK · Information) |
+| `terminal-build.svg`     | Gambar 14 — Terminal .NET (`dotnet build` sukses, 0 error) |
 
 **Ingin format PNG?** Buka **`docs/img/konversi-png.html`** dengan klik dua kali
 (berjalan di browser, tanpa internet), lalu klik **"Unduh semua PNG"**. Kelima

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="424" viewBox="0 0 920 424" xml:space="preserve" font-family="Cascadia Code, Consolas, monospace">
+  <defs><filter id="td" x="-4%" y="-4%" width="108%" height="112%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0b2545" flood-opacity="0.25"/></filter></defs>
+  <rect width="920" height="424" fill="#eef2f7"/>
+  <g filter="url(#td)"><rect x="16" y="16" width="888" height="372" rx="8" fill="#0c0c0c"/></g>
+  <!-- title bar -->
+  <path d="M16 24 a8 8 0 0 1 8 -8 h872 a8 8 0 0 1 8 8 v22 h-888 z" fill="#1f1f1f"/>
+  <circle cx="34" cy="31" r="5" fill="#ff5f56"/><circle cx="52" cy="31" r="5" fill="#ffbd2e"/><circle cx="70" cy="31" r="5" fill="#27c93f"/>
+  <text x="460" y="36" text-anchor="middle" font-size="12" fill="#c8c8c8">Windows PowerShell — iJAP</text>
+
+  <!-- body -->
+  <g font-size="13.5">
+    <text x="28" y="78" fill="#d6d6d6">PS C:\Users\GGP\Documents\APPGGP\iJAP&gt; <tspan fill="#ffffff">dotnet --version</tspan></text>
+    <text x="28" y="98" fill="#d6d6d6">8.0.428</text>
+
+    <text x="28" y="138" fill="#d6d6d6">PS C:\Users\GGP\Documents\APPGGP\iJAP&gt; <tspan fill="#ffffff">dotnet build</tspan></text>
+    <text x="28" y="158" fill="#b5b5b5">  Determining projects to restore...</text>
+    <text x="28" y="178" fill="#b5b5b5">  Restored C:\Users\GGP\Documents\APPGGP\iJAP\iJAP.vbproj (in 65 ms).</text>
+    <text x="28" y="198" fill="#b5b5b5">  iJAP -&gt; C:\Users\GGP\Documents\APPGGP\iJAP\bin\Debug\net8.0-windows\iJAP.dll</text>
+
+    <text x="28" y="238" fill="#16c60c" font-weight="bold">Build succeeded.</text>
+    <text x="28" y="258" fill="#d6d6d6">    0 Warning(s)</text>
+    <text x="28" y="278" fill="#16c60c">    0 Error(s)</text>
+
+    <text x="28" y="312" fill="#b5b5b5">Time Elapsed 00:00:01.74</text>
+
+    <text x="28" y="352" fill="#d6d6d6">PS C:\Users\GGP\Documents\APPGGP\iJAP&gt; <tspan fill="#ffffff">dotnet run</tspan></text>
+    <rect x="300" y="341" width="8" height="15" fill="#d6d6d6"/>
+  </g>
+
+  <text x="16" y="412" fill="#829ab1" font-size="12" font-style="italic">Gambar 14. Hasil build .NET (dotnet build) — Build succeeded, 0 error</text>
+</svg>
