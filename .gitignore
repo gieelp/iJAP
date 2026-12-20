@@ -1,6 +1,8 @@
 ## Output build .NET
 bin/
 obj/
+publish/
+shots/
 
 ## Visual Studio / VS Code
 .vs/

@@ -1,0 +1,63 @@
+name: Build iJAP (Windows Forms / VB.NET / .NET 8)
+
+# Jalan otomatis saat push ke main, dan bisa dijalankan manual dari tab Actions.
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout kode
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Tampilkan versi tools (bukti lingkungan)
+        run: |
+          dotnet --info
+          echo "----"
+          dotnet --version
+
+      - name: Restore
+        run: dotnet restore iJAP.vbproj
+
+      - name: Build (Release)
+        run: dotnet build iJAP.vbproj -c Release --no-restore
+
+      - name: Publish (self-contained, satu file .exe)
+        run: >
+          dotnet publish iJAP.vbproj -c Release -r win-x64
+          --self-contained true -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -o publish
+
+      - name: Buat screenshot UI otomatis (opsional)
+        continue-on-error: true
+        run: |
+          New-Item -ItemType Directory -Force -Path shots | Out-Null
+          dotnet build iJAP.vbproj -c Debug --no-restore
+          $dll = Get-ChildItem -Recurse -Filter iJAP.dll -Path bin\Debug | Select-Object -First 1
+          & dotnet $dll.FullName --shots (Resolve-Path shots)
+          Get-ChildItem shots
+        shell: pwsh
+
+      - name: Unggah aplikasi (.exe)
+        uses: actions/upload-artifact@v4
+        with:
+          name: iJAP-exe
+          path: publish/iJAP.exe
+          if-no-files-found: error
+
+      - name: Unggah screenshot (jika berhasil dibuat)
+        uses: actions/upload-artifact@v4
+        with:
+          name: iJAP-screenshots
+          path: shots/*.png
+          if-no-files-found: ignore
